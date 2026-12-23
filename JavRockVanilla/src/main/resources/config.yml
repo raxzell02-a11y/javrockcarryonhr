@@ -1,0 +1,35 @@
+stack:
+  enabled: true
+  max-stack-size: 1000
+  exclude-shulker-boxes: true
+  exclude-damaged-items: true
+  excluded-materials:
+    - AIR
+    - TOTEM_OF_UNDYING
+    - ELYTRA
+    - CROSSBOW
+    - BOW
+    - TRIDENT
+    - MACE
+    - SHIELD
+
+creeper:
+  prevent-block-damage-all-worlds: true
+  keep-damage-to-entities: true
+
+blast-enchant:
+  enabled: true
+  book-custom-model-data: 1001
+  loot-chance-ancient-city: 0.22
+  loot-chance-mansion: 0.25
+  anvil-xp-cost: 5
+
+waystones:
+  enabled: true
+  custom-model-data: 2001
+  teleport-cooldown-seconds: 5
+
+backpack:
+  enabled: true
+  custom-model-data: 3001
+  rows: 1

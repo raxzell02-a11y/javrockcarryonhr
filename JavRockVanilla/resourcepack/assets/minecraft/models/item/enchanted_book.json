@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:item/enchanted_book",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1001
+      },
+      "model": "javrockvanilla:item/blast_book"
+    }
+  ]
+}

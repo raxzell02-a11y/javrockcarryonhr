@@ -1,0 +1,11 @@
+name: JavRockVanilla
+version: 1.0.0
+main: id.my.javrocksmp.vanilla.JavRockVanillaPlugin
+api-version: '1.21'
+author: JavRockSMP
+description: All-in-one vanilla+ plugin for Paper 1.21.11 (1000+ virtual stack, Waystones, Backpack, Blast 3x3 Anvil Enchant, Creeper Grief Guard).
+commands:
+  javrockvanilla:
+    description: Manage JavRockVanilla plugin
+    usage: /javrockvanilla <reload|givebook|givebackpack|givewaystone>
+    aliases: [jrv]
